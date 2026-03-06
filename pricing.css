@@ -1,0 +1,26 @@
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+}
+
+.pricing{
+border:1px solid #ccc;
+padding:30px;
+text-align:center;
+width:250px;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+button{
+background:black;
+color:white;
+border:none;
+padding:10px;
+}
